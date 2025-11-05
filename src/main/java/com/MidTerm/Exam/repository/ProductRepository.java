@@ -1,6 +1,6 @@
-package com.johnverz.webdev1_g1.repository;
+package com.MidTerm.Exam.repository;
 
-import com.johnverz.webdev1_g1.model.Car;
+import com.MidTerm.Exam.model.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface ProductRepository extends JpaRepository<Product, Integer> {

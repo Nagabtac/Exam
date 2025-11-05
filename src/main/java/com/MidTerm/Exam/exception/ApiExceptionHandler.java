@@ -1,4 +1,4 @@
-package com.Exam.MidTerm.exception;
+package com.MidTerm.Exam.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

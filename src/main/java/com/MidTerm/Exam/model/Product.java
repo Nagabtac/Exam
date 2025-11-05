@@ -1,9 +1,10 @@
-package com.Exam.MidTerm.model;
+package com.MidTerm.Exam.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "Products")
@@ -16,6 +17,7 @@ public class Product{
     private int stock;
     private int unit;
     private double price;
+    
     public int getId(){return id;}
 
     public String getName() {

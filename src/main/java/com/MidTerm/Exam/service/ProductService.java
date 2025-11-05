@@ -1,13 +1,14 @@
-package com.johnverz.webdev1_g1.service;
+package com.MidTerm.Exam.service;
 
-import com.johnverz.webdev1_g1.dto.CarDTO;
-import com.johnverz.webdev1_g1.exception.ResourceNotFoundException;
-import com.johnverz.webdev1_g1.model.Car;
-import com.johnverz.webdev1_g1.repository.CarRepository;
+import com.MidTerm.Exam.model.Product;
+import com.MidTerm.Exam.dto.ProductDTO;
+import com.MidTerm.Exam.exception.ApiExceptionHandler;
+import com.MidTerm.Exam.model.Product;
+import com.MidTerm.Exam.repository.ProductRepository;
 
 import org.springframework.security.access.method.P;
 import org.springframework.stereotype.Service;
-
+    
 import java.util.List;
 
 @Service
@@ -28,18 +29,20 @@ public class ProductService {
 
     public Product save(ProductDTO productDTO){
         Product newProduct = new Product();
-        newProduct.setModel(productDTO.getModel());
-        newProduct.setYear(productDTO.getYear());
-        newProduct.setColor(productDTO.getColor());
-        newProduct.setMake(productDTO.getMake());
+        newProduct.setName(productDTO.getName());
+        newProduct.setDescription(productDTO.getDescription());
+        newProduct.setStock(productDTO.getStock());
+        newProduct.setUnit(productDTO.getUnit());
+        newProduct.setPrice(productDTO.getPrice());
         return repository.save(newProduct);
     }
 
     public Product updateProduct(Product product, ProductDTO productDTO){
-        product.setModel(productDTO.getModel());
-        product.setYear(productDTO.getYear());
-        product.setColor(productDTO.getColor());
-        product.setMake(productDTO.getMake());
+        product.setName(productDTO.getName());
+        product.setDescription(productDTO.getDescription());
+        product.setStock(productDTO.getStock());
+        product.setUnit(productDTO.getUnit());
+        product.setPrice(productDTO.getPrice());
         return repository.save(product);
     }
 
