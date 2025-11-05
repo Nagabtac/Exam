@@ -1,12 +1,10 @@
-package com.MidTerm.Exam.api;
+package com.MidTerm.Exam.controller.api;
 
 import com.MidTerm.Exam.dto.ProductDTO;
 import com.MidTerm.Exam.model.Product;
-import com.MidTerm.Exam.repository.ProductRepository;
 import com.MidTerm.Exam.service.ProductService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
-import org.springframework.security.access.method.P;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 
